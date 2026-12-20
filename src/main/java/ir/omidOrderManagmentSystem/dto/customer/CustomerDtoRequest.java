@@ -12,7 +12,7 @@ public record CustomerDtoRequest(
 
         String phonNumber,
 
-        List<Order> orders
+        List<Long> orders
 
 ) {
 }

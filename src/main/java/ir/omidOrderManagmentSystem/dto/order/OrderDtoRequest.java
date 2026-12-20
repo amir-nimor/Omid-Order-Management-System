@@ -20,7 +20,7 @@ public record OrderDtoRequest(
 
         OrderStatus orderStatus,
 
-        Long customer
+        Integer customer
 
 
         ) {

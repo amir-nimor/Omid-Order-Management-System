@@ -18,6 +18,6 @@ public record OrderDtoResponse (
 
         OrderStatus orderStatus,
 
-        Long customer
+        Integer customer
 ){
 }

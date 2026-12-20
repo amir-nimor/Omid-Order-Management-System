@@ -12,6 +12,6 @@ public record CustomerDtoResponse (
 
         String phonNumber,
 
-        List<Order> orders
+        List<Long> orders
 ){
 }

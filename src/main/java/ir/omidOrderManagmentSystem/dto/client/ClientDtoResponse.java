@@ -8,7 +8,7 @@ public record ClientDtoResponse (
 
         String fullname,
 
-        List<Long> customers,
+        List<Integer> customers,
 
         List<Long> orders
 ){
